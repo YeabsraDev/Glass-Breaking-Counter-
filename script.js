@@ -1,19 +1,18 @@
 var glassNum = 30;
 
-while (glassNum < 0) {
+while (glassNum >= 0) {
     if (glassNum > 0){
 
         glassNum -= 1;
-        console.log(`one glass has been broken and the remain glass is 🍷${glassNum}🍷`)
+        document.getElementById("glassShow-el").innerHTML +=`<p>one glass has been broken and the remain glass is 🍷${glassNum}🍷</p>`
 
-    }else if(glassNum < 0){
+    }else if(glassNum == 0){
 
         glassNum -= 1;
-        console.log(`there is no glass lift`)
-
+        document.getElementById("glassShow-el").innerHTML += `<p>there is no glass lift</p>`
+        break
     }else{
-
-        console.log(`there is problem in the code`)
-
+        console.log("there is a problem in code");
+        
     }
 }
