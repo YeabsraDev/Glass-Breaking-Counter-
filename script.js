@@ -1,18 +1,20 @@
 var glassNum = 30;
+var glassOutput = document.getElementById("glassShow-el");
 
-while (glassNum >= 0) {
-    if (glassNum > 0){
+function breakOneGlass() {
+    if (glassNum <= 0) return;
 
-        glassNum -= 1;
-        document.getElementById("glassShow-el").innerHTML +=`<p> 1 glass broken,🍷${glassNum}🍷 left </p> <br >`
+    glassNum -= 1;
+    glassOutput.insertAdjacentHTML(
+        "beforeend",
+        `<p>1 glass broken, 🍷${glassNum}🍷 left</p>`
+    );
 
-    }else if(glassNum == 0){
-
-        glassNum -= 1;
-        document.getElementById("glassShow-el").innerHTML += `<p>there is no glass lift</p>`
-        break
-    }else{
-        console.log("there is a problem in code");
-        
+    if (glassNum === 0) {
+        glassOutput.insertAdjacentHTML("beforeend", "<p>There is no glass left.</p>");
+    } else {
+        window.setTimeout(breakOneGlass, 3000);
     }
 }
+
+window.setTimeout(breakOneGlass, 3000);
