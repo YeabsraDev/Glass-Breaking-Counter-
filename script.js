@@ -4,7 +4,7 @@ while (glassNum >= 0) {
     if (glassNum > 0){
 
         glassNum -= 1;
-        document.getElementById("glassShow-el").innerHTML +=`<p> 1 glass broken,🍷${glassNum}🍷 left </p> <br `
+        document.getElementById("glassShow-el").innerHTML +=`<p> 1 glass broken,🍷${glassNum}🍷 left </p> <br >`
 
     }else if(glassNum == 0){
 
