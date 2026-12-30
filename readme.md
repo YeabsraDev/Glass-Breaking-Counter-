@@ -1,3 +1,6 @@
+ 
+
+
 # 🍷 Glass Breaking Counter
 
 I built this small HTML, CSS, and JavaScript project to practice JavaScript syntax and turn what I was learning into a real page. Making it mobile-friendly was not the goal here, and the glass count is hardcoded to 30, so everything prints out as soon as you open the browser. I wrote the logic myself using only variables, a `while` loop, and `if` statements, only checking Google or AI when I forgot a syntax detail.
@@ -54,4 +57,10 @@ Follow these steps to run it locally:
 4. Open `index.html` in your browser (for example, via file path or a local server) to view the app.
 
 ## 🍿 Video
-<ADD_VIDEO_LINK_HERE>
+
+
+
+https://github.com/user-attachments/assets/6a145194-e76e-43b1-a340-803179678163
+
+
+
